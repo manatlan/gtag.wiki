@@ -21,12 +21,12 @@ class Starred(GTag):
         
     def build(self):
         return HBox(
-                Button("-", onclick=self.bind.addValue(-1) ),  
-                Text(self.bind.cpt,style="text-align:center"),
-                Button("+", onclick=self.bind.addValue(1) ), 
+                Button( "-", onclick=self.bind.addValue(-1) ),  
+                Text( self.bind.cpt, style="text-align:center" ),
+                Button( "+", onclick=self.bind.addValue(1) ), 
             )
 
-    def addValue(self,v):
+    def addValue(self, v):
         self.cpt+=v
 
 
