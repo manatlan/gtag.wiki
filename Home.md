@@ -29,7 +29,20 @@ class Starred(GTag):
     def addValue(self,v):
         self.cpt+=v
 
-app=Starred(12)
+
+class App(GTag):
+    def __init__(self):
+        self.cpt1=12
+        self.cpt2=7
+        super().__init__()
+        
+    def build(self):
+        return VBox(
+                HBox( Text("Value1:"), Starred( self.bind.cpt1 )),
+                HBox( Text("Value2:"), Starred( self.bind.cpt2 )),
+            )
+
+app=App()
 app.run()
 
 ```
