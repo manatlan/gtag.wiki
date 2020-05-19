@@ -13,34 +13,38 @@ At start, it was just a test, a proof of concept. But, while things going workin
 A hello world example, could be:
 
 ```python
+from gtag import GTag
+from gtag.tags import Button,HBox,VBox,Text
 
 class Starred(GTag):
-    def __init__(self,v=0):
-        self.cpt=v
+    def __init__(self, v=0):
+        self.value = v
         super().__init__()
         
     def build(self):
         return HBox(
-                Button( "-", onclick=self.bind.addValue(-1) ),  
-                Text( self.bind.cpt, style="text-align:center" ),
-                Button( "+", onclick=self.bind.addValue(1) ), 
-            )
+            Button( "-", onclick=self.bind.addValue(-1) ),  
+            Text( self.bind.value, style="text-align:center" ),
+            Button( "+", onclick=self.bind.addValue(1) ), 
+        )
 
     def addValue(self, v):
-        self.cpt+=v
+        self.value += v
 
 
 class App(GTag):
+    size=(400,150)
+    
     def __init__(self):
-        self.cpt1=12
-        self.cpt2=7
+        self.cpt1 = 12
+        self.cpt2 = 7
         super().__init__()
         
     def build(self):
         return VBox(
-                HBox( Text("Value1:"), Starred( self.bind.cpt1 )),
-                HBox( Text("Value2:"), Starred( self.bind.cpt2 )),
-            )
+            HBox( Text("Value1:"), Starred( self.bind.cpt1 )),
+            HBox( Text("Value2:"), Starred( self.bind.cpt2 )),
+        )
 
 app=App()
 app.run()
