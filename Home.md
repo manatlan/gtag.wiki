@@ -7,3 +7,5 @@ It's like [justpy](https://justpy.io/), [remi](https://github.com/dddomodossola/
 It's a lot inspired from [vuejs](https://vuejs.org/) (you will find life state, data, computed parts & state (like vuex)), but for python3 only on server side.
 
 It's pure python3, it only needs guy module.
+
+At start, it was just a test, a proof of concept. But, while things going working very well, with a minimal number of (<100) lines : it takes life as a real project, named **gtag**.
