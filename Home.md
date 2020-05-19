@@ -9,3 +9,27 @@ It's a lot inspired from [vuejs](https://vuejs.org/) (you will find life state, 
 It's pure python3, it only needs guy module.
 
 At start, it was just a test, a proof of concept. But, while things going working very well, with a minimal number of (<100) lines : it takes life as a real project, named **gtag**.
+
+A hello world example, could be:
+
+```python
+
+class Starred(GTag):
+    def __init__(self,v=0):
+        self.cpt=v
+        super().__init__()
+        
+    def build(self):
+        return HBox(
+                Button("-", onclick=self.bind.addValue(-1) ),  
+                Text(self.bind.cpt,style="text-align:center"),
+                Button("+", onclick=self.bind.addValue(1) ), 
+            )
+
+    def addValue(self,v):
+        self.cpt+=v
+
+app=Starred(12)
+app.run()
+
+```
