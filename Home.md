@@ -4,7 +4,7 @@ It's purpose is to let people create a **guy app**, without using html/js/css. L
 
 It's like [justpy](https://justpy.io/), [remi](https://github.com/dddomodossola/remi), [fluent](https://github.com/breitburg/fluent) ... but based on [guy](https://github.com/manatlan/gtag), so it inherits of all guy's features ootb (working in its own window gui (chrome or cef), working as a web server, working on all platforms, and can be released as apk/android, or a pypi app)
 
-It's a lot inspired from [vuejs](https://vuejs.org/) (you will find life state, data, computed parts & state (like vuex)), but for python3 only on server side.
+It's a lot inspired from [vuejs](https://vuejs.org/) (you will find lifecycle, own data, computed parts & state (like vuex)), but for python3 only on server side.
 
 It's pure python3, it only needs guy module.
 
